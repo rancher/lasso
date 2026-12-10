@@ -1,6 +1,6 @@
 module github.com/rancher/lasso/gotools/setup-envtest
 
-go 1.27.4
+go 1.27.5
 
 tool sigs.k8s.io/controller-runtime/tools/setup-envtest
 
